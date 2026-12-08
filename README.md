@@ -21,6 +21,8 @@
 ## 🕘 Riwayat Versi / Changelog
 
 - **v1.3.2** — Perbaikan contoh & README: cocokkan topic tombol pakai `== "D1"` (bukan `indexOf("pin_D1")`), debounce non-blocking, `randomSeed()`.
+- **v1.3.4** — Fix stream tak bisa dibuat ulang setelah 24 jam: resubscribe dua fase (stop, tunggu 1.5 dtk, baru get), hard-reset TLS setelah 3x gagal, restart MCU setelah 10x gagal. Polling tetap sebagai jaring pengaman.
+- **v1.3.3** — Teruskan event dump/sync awal sebagai topik `_sync` agar perintah yang masuk saat jeda resubscribe tidak hilang; cek versi `FirebaseClient` saat `begin()`.
 - **v1.3.1** — Heartbeat adaptif 30 detik + piggyback di `sendSensorData()`; threshold Online aplikasi 2 menit.
 
 ---
